@@ -1,9 +1,13 @@
-pandas
-numpy
-requests
-python-dotenv
-scikit-learn
-joblib
-matplotlib
-streamlit
-altair==4.2.2
+# Exact versions, so a rebuild on Streamlit Cloud cannot change the frozen app.
+pandas==3.1.2
+numpy==2.6.0
+requests==2.34.2
+python-dotenv==1.2.5
+# Version the saved models in models/ were trained with
+scikit-learn==1.8.0
+joblib==1.6.0
+matplotlib==3.11.2
+streamlit==1.69.0
+# Streamlit's web server. Pinned because Streamlit 1.60 with Starlette 1.8+ breaks st.image.
+starlette==1.11.2
+uvicorn==0.58.0
