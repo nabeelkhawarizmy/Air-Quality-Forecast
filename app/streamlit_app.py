@@ -157,7 +157,7 @@ st.markdown("---")
 meta = load_meta()
 if meta:
     st.info(
-        f"**NOTE:** This Streamlit app's **last GitHub commit was on 01 February 2026**.\n\n"  
+        f"**NOTE:** This Streamlit app's **forecast and data have been frozen since 01 February 2026**.\n\n"  
         f"However, the webpage may update itself if the app falls to sleep and then woken up by anyone. This is due to Streamlit's Free Community Cloud policy that puts the app to sleep after 12 hours of no traffic."
     )
 else:
@@ -174,10 +174,10 @@ st.markdown(
 - Learns by computing recent PM2.5 history and calendar patterns:
   - Recent PM2.5 history (e.g. yesterday, last week)
   - 7-day rolling mean (captures weekly rhythm)
-  - Day-of-week and month (captures simple seasonal/weekly patterns)
+  - Day of the week (captures simple weekly patterns)
 - Training data: OpenAQ daily PM2.5 aggregates (2025-09-12 to 2025-12-30) from an air quality sensor in Bogor.
 - Test data: 2025-12-31 to 2026-01-28.
-- The cutoff date for commits were 2026-01-31. No live updates were made after the last commit.
+- The cutoff date for commits were 2026-01-31. The data and forecast have not been updated since.
 
 ### How to interpret this chart
 - Blue bars: Observed historical daily averages (18-31 January 2026).
