@@ -175,9 +175,9 @@ st.markdown(
   - Recent PM2.5 history (e.g. yesterday, last week)
   - 7-day rolling mean (captures weekly rhythm)
   - Day-of-week and month (captures simple seasonal/weekly patterns)
-- Training data: OpenAQ daily PM2.5 aggregates (2025-09-05 to 2025-12-29) from an air quality sensor in Bogor.
-- Test data: 2025-12-30 to 2025-01-28.
-- The cutoff date for commits were 2025-01-31. No live updates were made after the last commit.
+- Training data: OpenAQ daily PM2.5 aggregates (2025-09-12 to 2025-12-30) from an air quality sensor in Bogor.
+- Test data: 2025-12-31 to 2026-01-28.
+- The cutoff date for commits were 2026-01-31. No live updates were made after the last commit.
 
 ### How to interpret this chart
 - Blue bars: Observed historical daily averages (18-31 January 2026).
@@ -192,7 +192,7 @@ st.markdown(
 
 ### Data & reproducibility (portfolio snapshot)
 - This page is intentionally static. The dataset and forecast outputs are frozen to keep the link stable.
-- The OpenAQ raw API response is saved in `data/raw/` for traceability.
+- The OpenAQ raw API response is not included in the repository. Running `src/pull_openaq_days.py` with an OpenAQ API key saves a copy in `data/raw/`.
 - The processed data is saved in `data/processed/`.
 - Forecast outputs (CSV, plot) are saved in `reports/`.
 """
