@@ -145,8 +145,11 @@ st.subheader("Forecast for 01-14 February 2026")
 if PLOT_PNG.exists():
     st.image(str(PLOT_PNG), caption="Forecasts are computed using a ridge regression model.\n\n"
     "Data source: OpenAQ daily aggregates.",)
-    st.warning(f"**CAUTION:** WHO recommended daily PM2.5 limit is **{WHO_GUIDELINE} µg/m³.**\n\n"
-    f"To prevent health risks, reduce time spent outside if it exceeds this limit. We recommend to read the full disclaimer below.")
+    st.warning(
+        f"**CAUTION:** The WHO recommended daily PM2.5 limit is **{WHO_GUIDELINE:.0f} µg/m³**. "
+        "This is a past forecast from a learning project, so please don't use it to plan your day. "
+        "For health decisions, check a live air quality source."
+    )
 else:
     fig = make_bar_chart(df_hist, df_fc)
     st.pyplot(fig)
