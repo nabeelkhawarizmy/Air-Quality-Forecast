@@ -152,6 +152,18 @@ else:
     st.pyplot(fig)
 st.markdown("")
 
+# Main takeaway (numbers from reports/metrics.json)
+st.subheader("What I learned")
+st.markdown(
+    """
+**Before trusting a forecast, compare it with a simple guess.**
+
+My first model was off by about 21 µg/m³ on average. Simply reusing the value from two days earlier was off by about 14, so the simple guess did better. I never ran that comparison for the later models behind this chart, so please treat this forecast as a learning exercise.
+
+Read the full story in the [README](https://github.com/nabeelkhawarizmy/Air-Quality-Forecast#learnings--future-work).
+"""
+)
+
 # Disclaimers
 st.markdown("---")
 meta = load_meta()
