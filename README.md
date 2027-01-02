@@ -32,6 +32,11 @@ Using the [Sensors API](https://docs.openaq.org/resources/sensors), data on air 
 <br><br>
 
 ## Learnings & future work
+### Why my model lost to a simple guess
+I tested the model on 30 days it had not seen. On average, its forecasts were off by 13.7 µg/m³. Always guessing the average PM2.5 of the training days was off by only 12.0 µg/m³. I have not tested the reasons yet, but this is what I think happened:
+- I left out the most useful clue. When the model predicted tomorrow, it never saw today's PM2.5, only older days. That's like guessing tomorrow's weather without looking out of the window.
+- It had little to learn from. About 110 days is less than half a year, so it may have learned patterns that were just coincidence. Guessing the average can't make that mistake.
+- It only saw past pollution and the day of the week. I gave it nothing about rain or wind, which could explain why the air suddenly gets cleaner or dirtier.
 ### What I learned when programming this
 - Ensuring a robust dataset & model is important, especially through data cleaning & sanity checks (missingness, leakage, use only past values). Otherwise the analysis & prediction would be invalid.
 - Even a forecast that may look simple require plenty of code.
