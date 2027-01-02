@@ -9,9 +9,10 @@ Is the air quality in Bogor healthy for the upcoming days?
 
 This experimental project explores that question using publicly available data from OpenAQ. The goal is to build a predictive model that forecasts the air quality based on recent patterns, and also educate the WHO (World Health Organization) PM2.5 air quality threshold.
 <br><br>
-## Potential value to users
-- Help Bogor's residents decide if it is safe to engage in outdoor activities.
-- Support Bogor's policymakers to make data-driven decisions to improve health and the environment.
+## Who this project is for
+This is a learning project. It shows other beginners how I built a simple air quality forecast, what went wrong, and what I would do differently.
+
+If a future version is improved, uses other data such as rain and wind, and proves more accurate than a simple guess, it could potentially help Bogor's residents plan outdoor activities and support policymakers' decisions.
 <br><br>
 ## :warning: Disclaimer
 This project is simply the author's initial exploration of building a machine learning (ML) model. The outputs are prone to bias and error.  
